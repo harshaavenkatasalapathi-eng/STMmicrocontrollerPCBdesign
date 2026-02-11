@@ -1,5 +1,7 @@
 STM32 Microcontroller PCB (2-Layer)
 
+<img width="983" height="662" alt="Screenshot 2026-02-12 015455" src="https://github.com/user-attachments/assets/1b5971c2-86c8-41af-bf59-8a791f0c50e8" />
+
 Overview:
 
 --This project is a compact 2-layer STM32 microcontroller PCB designed using Altium Designer.
